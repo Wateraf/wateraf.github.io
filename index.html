@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mizu Lab</title>
+  <meta name="description" content="Mizu Lab builds apps and tries new ideas. NeoReflex and BabyTab are on the App Store." />
+  <meta property="og:title" content="Mizu Lab" />
+  <meta property="og:description" content="Apps from Mizu Lab — NeoReflex and BabyTab, and more on the way." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Syne:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0a1218;
+      --bg-raise: #111b24;
+      --text: #e8eef2;
+      --muted: #8aa0ad;
+      --line: #1e2c38;
+      --accent: #5ec4d4;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: Figtree, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(90% 60% at 80% 0%, rgba(30, 90, 110, 0.35), transparent 55%),
+        radial-gradient(70% 50% at 10% 100%, rgba(20, 50, 70, 0.4), transparent 50%),
+        var(--bg);
+      line-height: 1.55;
+      min-height: 100svh;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .wrap {
+      width: min(920px, 100% - 2.5rem);
+      margin-inline: auto;
+    }
+
+    .hero {
+      min-height: 100svh;
+      display: grid;
+      align-content: end;
+      padding: clamp(5rem, 12vh, 7rem) 0 clamp(3rem, 8vh, 5rem);
+    }
+
+    .brand {
+      font-family: Syne, sans-serif;
+      font-weight: 500;
+      font-size: clamp(3rem, 12vw, 6.5rem);
+      line-height: 0.92;
+      letter-spacing: -0.04em;
+      margin-bottom: 1.25rem;
+    }
+
+    .lede {
+      font-family: Syne, sans-serif;
+      font-weight: 500;
+      font-size: clamp(1.25rem, 2.8vw, 1.75rem);
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+      margin-bottom: 0.75rem;
+      max-width: 24ch;
+    }
+
+    .sub {
+      color: var(--muted);
+      font-size: clamp(1rem, 2vw, 1.1rem);
+      max-width: 40ch;
+      margin-bottom: 1.75rem;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.7rem;
+    }
+
+    .cta {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.75rem 1.15rem;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      border: 1px solid var(--line);
+      background: var(--bg-raise);
+      transition: border-color 0.2s, background 0.2s;
+    }
+
+    .cta:hover {
+      border-color: rgba(94, 196, 212, 0.45);
+      background: #152230;
+    }
+
+    .cta-primary {
+      background: var(--text);
+      color: var(--bg);
+      border-color: var(--text);
+    }
+
+    .cta-primary:hover {
+      background: #fff;
+      border-color: #fff;
+    }
+
+    .apps {
+      padding: clamp(3rem, 8vw, 5rem) 0;
+      display: grid;
+      gap: clamp(2.5rem, 6vw, 3.5rem);
+      border-top: 1px solid var(--line);
+    }
+
+    .app {
+      display: grid;
+      gap: 1.5rem;
+      align-items: center;
+    }
+
+    @media (min-width: 640px) {
+      .app {
+        grid-template-columns: auto 1fr;
+        gap: 2rem;
+      }
+    }
+
+    .app-icon {
+      width: clamp(112px, 22vw, 148px);
+      height: clamp(112px, 22vw, 148px);
+      border-radius: 22%;
+    }
+
+    .tag {
+      display: block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.4rem;
+    }
+
+    .app h2 {
+      font-family: Syne, sans-serif;
+      font-weight: 600;
+      font-size: clamp(1.6rem, 4vw, 2.1rem);
+      letter-spacing: -0.03em;
+      margin-bottom: 0.45rem;
+    }
+
+    .app p {
+      color: var(--muted);
+      max-width: 40ch;
+      margin-bottom: 1.1rem;
+    }
+
+    .store {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      padding: 0.7rem 1.1rem 0.7rem 0.7rem;
+      background: var(--text);
+      color: var(--bg);
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      transition: transform 0.2s, background 0.2s;
+    }
+
+    .store:hover {
+      transform: translateY(-2px);
+      background: #fff;
+    }
+
+    .store img {
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+    }
+
+    .store small {
+      display: block;
+      font-size: 0.68rem;
+      font-weight: 500;
+      opacity: 0.65;
+      line-height: 1.1;
+    }
+
+    footer {
+      padding: 2rem 0 3rem;
+      border-top: 1px solid var(--line);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.5rem;
+      justify-content: space-between;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    footer .mark {
+      font-family: Syne, sans-serif;
+      font-weight: 500;
+      color: var(--text);
+      letter-spacing: -0.02em;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero" id="top">
+      <h1 class="brand">Mizu Lab</h1>
+      <p class="lede">Building apps. Trying new things.</p>
+      <p class="sub">NeoReflex and BabyTab are live on the App Store — more apps on the way, and the ones already out keep getting better.</p>
+      <div class="cta-row">
+        <a class="cta cta-primary" href="#neoreflex">NeoReflex</a>
+        <a class="cta" href="#babytab">BabyTab</a>
+      </div>
+    </header>
+
+    <main class="apps" id="apps">
+      <section class="app" id="neoreflex">
+        <img class="app-icon" src="assets/neoreflex-icon.jpg" alt="NeoReflex icon" width="148" height="148" />
+        <div>
+          <span class="tag">Reaction training</span>
+          <h2>NeoReflex</h2>
+          <p>A 30-second Grid Shot on a 4×6 board. Tap glowing targets, build combos, beat your best.</p>
+          <a class="store" href="https://apps.apple.com/app/reaction-training-neoreflex/id6790089149" rel="noopener" target="_blank">
+            <img src="assets/neoreflex-icon.jpg" alt="" width="36" height="36" />
+            <span><small>Download on the</small>App Store</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="app" id="babytab">
+        <img class="app-icon" src="assets/babytab-icon.jpg" alt="BabyTab icon" width="148" height="148" />
+        <div>
+          <span class="tag">Baby tracker</span>
+          <h2>BabyTab</h2>
+          <p>Log feeds, diapers, sleep, and more from one screen. Fast gestures — care logs stay on device.</p>
+          <a class="store" href="https://apps.apple.com/app/baby-tracker-babytab/id6789550198" rel="noopener" target="_blank">
+            <img src="assets/babytab-icon.jpg" alt="" width="36" height="36" />
+            <span><small>Download on the</small>App Store</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span class="mark">Mizu Lab</span>
+      <span>Building apps</span>
+    </footer>
+  </div>
+</body>
+</html>

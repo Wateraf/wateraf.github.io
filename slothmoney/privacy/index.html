@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SlothMoney Privacy Policy — Mizu Lab</title>
+  <meta name="description" content="Privacy Policy for SlothMoney (樹懶記帳) by Mizu Lab. 100% offline local storage, zero tracking, zero data collection." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Syne:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0a1218;
+      --bg-raise: #111b24;
+      --text: #e8eef2;
+      --muted: #8aa0ad;
+      --line: #1e2c38;
+      --accent: #5ec4d4;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Figtree, -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(90% 60% at 80% 0%, rgba(30, 90, 110, 0.35), transparent 55%),
+        radial-gradient(70% 50% at 10% 100%, rgba(20, 50, 70, 0.4), transparent 50%),
+        var(--bg);
+      line-height: 1.65;
+      min-height: 100svh;
+      padding: 2.5rem 0 4rem;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { width: min(760px, 100% - 2.5rem); margin-inline: auto; }
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 2.5rem;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    .brand { font-family: Syne, sans-serif; font-weight: 600; color: var(--text); font-size: 1.05rem; }
+    .nav-links { display: flex; gap: 1.25rem; }
+    h1 {
+      font-family: Syne, sans-serif;
+      font-size: clamp(1.9rem, 5vw, 2.7rem);
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.5rem;
+    }
+    .meta { color: var(--muted); font-size: 0.92rem; margin-bottom: 2rem; }
+    .card {
+      background: var(--bg-raise);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 1.5rem 1.75rem;
+      margin-bottom: 1.25rem;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--accent);
+      border: 1px solid rgba(94, 196, 212, 0.35);
+      background: rgba(94, 196, 212, 0.08);
+      padding: 0.25rem 0.7rem;
+      border-radius: 999px;
+      margin-bottom: 1rem;
+    }
+    h2 { font-size: 1.15rem; margin: 1.4rem 0 0.45rem; color: var(--text); }
+    h2:first-of-type { margin-top: 0; }
+    p, li { color: var(--muted); font-size: 0.95rem; margin-bottom: 0.55rem; }
+    ul { padding-left: 1.25rem; margin-bottom: 0.55rem; }
+    strong { color: var(--text); font-weight: 600; }
+    .divider { height: 1px; background: var(--line); margin: 2.25rem 0; }
+    footer {
+      margin-top: 2.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--line);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="nav">
+      <a class="brand" href="/">Mizu Lab</a>
+      <div class="nav-links">
+        <a href="/slothmoney/privacy/">Privacy</a>
+        <a href="/slothmoney/support/">Support</a>
+        <a href="/">Home</a>
+      </div>
+    </nav>
+
+    <span class="badge">100% Offline · Zero Data Collection</span>
+    <h1>SlothMoney Privacy Policy</h1>
+    <p class="meta">Effective Date: December 23, 2026 · Developer: Mizu Lab</p>
+
+    <div class="card">
+      <h2>1. Summary</h2>
+      <p><strong>SlothMoney</strong> is designed to be 100% offline. We do not operate cloud servers, we do not require accounts, and we do <strong>not</strong> collect, store, sell, or transmit your personal or financial data.</p>
+
+      <h2>2. Local-Only Data Storage</h2>
+      <ul>
+        <li>All transactions, accounts, ledgers, categories, members, and merchant rules are stored exclusively on your iPhone using Apple's SwiftData framework.</li>
+        <li>Your preferences are stored locally via <code>UserDefaults</code>.</li>
+        <li>Monthly free-tier PDF reconciliation usage counts are stored locally in the iOS Keychain strictly on your device.</li>
+        <li>If you enable Face ID / Touch ID privacy lock, authentication is handled entirely by Apple's <code>LocalAuthentication</code> framework. SlothMoney never accesses biometric data.</li>
+      </ul>
+
+      <h2>3. PDF Bank Statement Reconciliation</h2>
+      <p>When you import a PDF bank or credit card statement (via Files or the iOS Share Extension), the file is parsed <strong>strictly in memory on your device</strong>. Temporary staged copies are immediately deleted after processing or closing the import flow. Statements are never uploaded anywhere.</p>
+
+      <h2>4. In-App Purchases &amp; Subscriptions</h2>
+      <p>Optional <strong>SlothMoney Pro</strong> purchases (Monthly, Yearly with 7-day free trial, and Lifetime) are processed solely by Apple through StoreKit 2. We never receive your credit card or Apple ID billing information.</p>
+
+      <h2>5. Tracking &amp; Third-Party Analytics</h2>
+      <p>SlothMoney contains <strong>no ads, no third-party analytics SDKs, and no cross-app tracking</strong>.</p>
+
+      <h2>6. Backups &amp; Exports</h2>
+      <p>When you export a JSON backup or CSV spreadsheet, the file is saved only where you choose (e.g., iCloud Drive or Files) under your own control.</p>
+
+      <h2>7. Contact</h2>
+      <p>Questions about this Privacy Policy? Email us at <a href="mailto:mizulab2026@gmail.com">mizulab2026@gmail.com</a>.</p>
+    </div>
+
+    <div class="divider"></div>
+
+    <h1 style="font-size: clamp(1.5rem, 4vw, 2.1rem);">SlothMoney 樹懶記帳 · 私隱政策</h1>
+    <p class="meta">生效日期：2026 年 12 月 23 日 · 開發者：Mizu Lab</p>
+
+    <div class="card">
+      <h2>一、核心承諾</h2>
+      <p><strong>SlothMoney 樹懶記帳</strong>採用 100% 純本地離線架構。我們不設雲端伺服器、毋須註冊帳號，亦<strong>絕不收集、儲存、出售或上傳</strong>任何個人或財務資料。</p>
+
+      <h2>二、純本機資料儲存</h2>
+      <ul>
+        <li>所有交易紀錄、帳戶、帳本、分類、成員與商戶自動規則，均僅儲存於你的 iPhone 本機（Apple SwiftData）。</li>
+        <li>介面偏好設定僅存於本機 <code>UserDefaults</code>。</li>
+        <li>免費版每月 PDF 對帳次數僅存於本機 iOS Keychain，僅用於本機額度計算。</li>
+        <li>如啟用 Face ID／Touch ID 私隱鎖定，驗證全程交由 Apple <code>LocalAuthentication</code> 處理，本 App 不會讀取任何生物辨識資料。</li>
+      </ul>
+
+      <h2>三、PDF 月結單離線對帳</h2>
+      <p>你透過「檔案」或系統分享選單匯入的 PDF 月結單，只會於裝置記憶體內即時離線解析。暫存副本於讀取完成或關閉畫面後會立即刪除，絕不上傳至任何伺服器。</p>
+
+      <h2>四、應用程式內購買與訂閱</h2>
+      <p>可選購的 <strong>SlothMoney Pro</strong> 方案（月度訂閱、年度訂閱含 7 天試用、終身買斷）完全透過 Apple StoreKit 2 處理，我們不會接觸或儲存你的付款資料。</p>
+
+      <h2>五、追蹤與第三方分析</h2>
+      <p>本應用程式<strong>不含廣告、不含第三方追蹤 SDK，亦不進行任何跨應用程式追蹤</strong>。</p>
+
+      <h2>六、聯絡我們</h2>
+      <p>如對本私隱政策有任何疑問，請電郵至 <a href="mailto:mizulab2026@gmail.com">mizulab2026@gmail.com</a>。</p>
+    </div>
+
+    <footer>
+      <span>© 2026 Mizu Lab</span>
+      <span><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple Standard EULA</a></span>
+    </footer>
+  </div>
+</body>
+</html>

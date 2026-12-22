@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SlothMoney Support — Mizu Lab</title>
+  <meta name="description" content="Support, FAQ, and contact information for SlothMoney (樹懶記帳) by Mizu Lab." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Syne:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0a1218;
+      --bg-raise: #111b24;
+      --text: #e8eef2;
+      --muted: #8aa0ad;
+      --line: #1e2c38;
+      --accent: #5ec4d4;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Figtree, -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(90% 60% at 80% 0%, rgba(30, 90, 110, 0.35), transparent 55%),
+        radial-gradient(70% 50% at 10% 100%, rgba(20, 50, 70, 0.4), transparent 50%),
+        var(--bg);
+      line-height: 1.65;
+      min-height: 100svh;
+      padding: 2.5rem 0 4rem;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { width: min(760px, 100% - 2.5rem); margin-inline: auto; }
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 2.5rem;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    .brand { font-family: Syne, sans-serif; font-weight: 600; color: var(--text); font-size: 1.05rem; }
+    .nav-links { display: flex; gap: 1.25rem; }
+    h1 {
+      font-family: Syne, sans-serif;
+      font-size: clamp(1.9rem, 5vw, 2.7rem);
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.5rem;
+    }
+    .meta { color: var(--muted); font-size: 0.95rem; margin-bottom: 2rem; }
+    .card {
+      background: var(--bg-raise);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 1.5rem 1.75rem;
+      margin-bottom: 1.25rem;
+    }
+    .cta {
+      display: inline-block;
+      margin-top: 0.75rem;
+      background: var(--accent);
+      color: #061319;
+      font-weight: 600;
+      padding: 0.6rem 1.2rem;
+      border-radius: 10px;
+      font-size: 0.92rem;
+    }
+    .cta:hover { text-decoration: none; opacity: 0.9; }
+    h2 { font-size: 1.12rem; margin: 1.3rem 0 0.4rem; color: var(--text); }
+    h2:first-of-type { margin-top: 0; }
+    p { color: var(--muted); font-size: 0.95rem; margin-bottom: 0.5rem; }
+    strong { color: var(--text); font-weight: 600; }
+    .divider { height: 1px; background: var(--line); margin: 2.25rem 0; }
+    footer {
+      margin-top: 2.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--line);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="nav">
+      <a class="brand" href="/">Mizu Lab</a>
+      <div class="nav-links">
+        <a href="/slothmoney/privacy/">Privacy</a>
+        <a href="/slothmoney/support/">Support</a>
+        <a href="/">Home</a>
+      </div>
+    </nav>
+
+    <h1>SlothMoney Support</h1>
+    <p class="meta">Need help, found a bug, or want to suggest support for a bank PDF format? We're happy to help.</p>
+
+    <div class="card">
+      <h2>Contact Support</h2>
+      <p>Email: <a href="mailto:mizulab2026@gmail.com">mizulab2026@gmail.com</a></p>
+      <p>Please include your iOS version, SlothMoney version, and a brief description of the issue. <strong>Do not send unredacted personal bank statements.</strong></p>
+      <a class="cta" href="mailto:mizulab2026@gmail.com?subject=SlothMoney%20Support">Email Support</a>
+    </div>
+
+    <div class="card">
+      <h2>Frequently Asked Questions</h2>
+
+      <h2>How do I restore my SlothMoney Pro purchase?</h2>
+      <p>Open <strong>SlothMoney → Settings → SlothMoney Pro</strong> and tap <strong>Restore Purchases</strong> in the top-right corner.</p>
+
+      <h2>How do I cancel or manage a subscription?</h2>
+      <p>Open <strong>iPhone Settings → Apple ID → Subscriptions → SlothMoney</strong>, or tap <strong>Manage Subscriptions</strong> inside the SlothMoney Pro screen.</p>
+
+      <h2>Does SlothMoney upload my PDF statements?</h2>
+      <p>No. PDF parsing and reconciliation run 100% locally in memory on your iPhone. Temporary staged copies are removed automatically right after processing.</p>
+
+      <h2>How do I back up my data?</h2>
+      <p>Go to <strong>Settings → Export Full Backup (.json)</strong>. JSON backup and restore are free for everyone forever.</p>
+
+      <h2>What happens if my Pro subscription ends?</h2>
+      <p>Your existing transactions, accounts, ledgers, and rules are never deleted or locked out. You simply return to free-tier limits for creating new items beyond the free allowance.</p>
+    </div>
+
+    <div class="divider"></div>
+
+    <h1 style="font-size: clamp(1.5rem, 4vw, 2.1rem);">SlothMoney 樹懶記帳 · 技術支援</h1>
+    <p class="meta">如有任何問題、錯誤回報或希望新增支援特定銀行 PDF 月結單格式，歡迎隨時聯絡我們。</p>
+
+    <div class="card">
+      <h2>聯絡方式</h2>
+      <p>電郵：<a href="mailto:mizulab2026@gmail.com">mizulab2026@gmail.com</a></p>
+      <p>來信請註明 iOS 版本及 App 版本。為保障私隱，<strong>請勿附上未遮蓋個人資料的真實銀行月結單。</strong></p>
+
+      <h2>常見問題</h2>
+      <p><strong>如何恢復購買？</strong> 前往「設定 → SlothMoney Pro」，點選右上角「恢復購買」。</p>
+      <p><strong>如何管理或取消訂閱？</strong> 前往 iPhone「設定 → Apple ID → 訂閱項目 → SlothMoney」，或於 Pro 頁面點選「管理訂閱」。</p>
+      <p><strong>如何備份資料？</strong> 前往「設定 → 匯出完整備份檔 (.json)」。JSON 備份與還原永久免費。</p>
+      <p><strong>取消 Pro 後會遺失舊資料嗎？</strong> 絕不會。所有現有交易、帳戶、帳本與規則皆會完整保留，僅限制新增超過免費額度的項目。</p>
+    </div>
+
+    <footer>
+      <span>© 2026 Mizu Lab</span>
+      <span>
+        <a href="/slothmoney/privacy/">Privacy Policy</a> ·
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple Standard EULA</a>
+      </span>
+    </footer>
+  </div>
+</body>
+</html>
